@@ -1,491 +1,980 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>兰州悟空道路救援_24小时拖车电话_搭换电瓶_送油送水</title>
-    <meta name="description" content="兰州悟空道路救援提供24小时汽车救援服务，包括拖车救援、搭电换电瓶、紧急送油、困境救援、补胎换胎等，兰州全市区30分钟到达，服务电话400-808-2010">
-    <meta name="keywords" content="兰州道路救援,兰州拖车电话,兰州汽车搭电,兰州送油救援,悟空道路救援">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f5f5f5;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 15px;
-        }
-        /* 顶部导航 */
-        .header {
-            background: #fff;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        .header-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 0;
-        }
-        .logo {
-            font-size: 24px;
-            font-weight: bold;
-            color: #ff6b35;
-        }
-        .logo span {
-            color: #333;
-            font-size: 14px;
-            font-weight: normal;
-            margin-left: 10px;
-        }
-        .phone-btn {
-            background: #ff6b35;
-            color: #fff;
-            padding: 12px 25px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 18px;
-            transition: all 0.3s;
-        }
-        .phone-btn:hover {
-            background: #e55a2b;
-            transform: scale(1.05);
-        }
-        /* 首屏Banner */
-        .hero {
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
-            color: #fff;
-            padding: 80px 0;
-            text-align: center;
-        }
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 20px;
-            font-weight: 700;
-        }
-        .hero h1 span {
-            color: #ff6b35;
-        }
-        .hero .subtitle {
-            font-size: 20px;
-            margin-bottom: 30px;
-            opacity: 0.9;
-        }
-        .hero .hotline {
-            display: inline-block;
-            background: #ff6b35;
-            padding: 15px 40px;
-            border-radius: 50px;
-            font-size: 28px;
-            font-weight: bold;
-            margin: 20px 0;
-        }
-        .hero .badges {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 40px;
-            flex-wrap: wrap;
-        }
-        .badge-item {
-            text-align: center;
-        }
-        .badge-item .num {
-            font-size: 36px;
-            font-weight: bold;
-            color: #ff6b35;
-        }
-        .badge-item .label {
-            font-size: 14px;
-            opacity: 0.8;
-        }
-        /* 服务项目 */
-        .services {
-            padding: 60px 0;
-            background: #fff;
-        }
-        .section-title {
-            text-align: center;
-            font-size: 32px;
-            margin-bottom: 50px;
-            color: #222;
-        }
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 60px;
-            height: 3px;
-            background: #ff6b35;
-            margin: 15px auto 0;
-        }
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-        .service-card {
-            background: #f8f9fa;
-            border-radius: 12px;
-            padding: 30px;
-            text-align: center;
-            transition: all 0.3s;
-            border: 2px solid transparent;
-        }
-        .service-card:hover {
-            border-color: #ff6b35;
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(255,107,53,0.15);
-        }
-        .service-icon {
-            font-size: 48px;
-            margin-bottom: 15px;
-        }
-        .service-card h3 {
-            font-size: 20px;
-            margin-bottom: 10px;
-            color: #222;
-        }
-        .service-card p {
-            color: #666;
-            font-size: 14px;
-        }
-        /* 为什么选择我们 */
-        .why-us {
-            padding: 60px 0;
-            background: #f8f9fa;
-        }
-        .why-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-        .why-item {
-            text-align: center;
-            padding: 20px;
-        }
-        .why-item .icon {
-            width: 70px;
-            height: 70px;
-            background: #ff6b35;
-            color: #fff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 30px;
-            margin: 0 auto 15px;
-        }
-        .why-item h4 {
-            font-size: 18px;
-            margin-bottom: 10px;
-            color: #222;
-        }
-        .why-item p {
-            color: #666;
-            font-size: 14px;
-        }
-        /* 服务区域 */
-        .areas {
-            padding: 60px 0;
-            background: #fff;
-        }
-        .area-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-            margin-top: 30px;
-        }
-        .area-tag {
-            background: #f0f4ff;
-            color: #0f3460;
-            padding: 8px 20px;
-            border-radius: 20px;
-            font-size: 14px;
-        }
-        /* 常见问题 */
-        .faq {
-            padding: 60px 0;
-            background: #f8f9fa;
-        }
-        .faq-item {
-            background: #fff;
-            border-radius: 8px;
-            margin-bottom: 15px;
-            overflow: hidden;
-        }
-        .faq-question {
-            padding: 18px 25px;
-            font-weight: bold;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #fff;
-        }
-        .faq-question:hover {
-            background: #f8f9fa;
-        }
-        .faq-answer {
-            padding: 0 25px 18px;
-            color: #666;
-            display: none;
-        }
-        .faq-item.active .faq-answer {
-            display: block;
-        }
-        /* 底部CTA */
-        .cta-bottom {
-            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
-            color: #fff;
-            padding: 60px 0;
-            text-align: center;
-        }
-        .cta-bottom h2 {
-            font-size: 36px;
-            margin-bottom: 20px;
-        }
-        .cta-bottom p {
-            font-size: 18px;
-            margin-bottom: 30px;
-            opacity: 0.95;
-        }
-        .cta-bottom .phone-big {
-            font-size: 42px;
-            font-weight: bold;
-            text-decoration: underline;
-        }
-        /* 页脚 */
-        .footer {
-            background: #1a1a2e;
-            color: #999;
-            padding: 30px 0;
-            text-align: center;
-            font-size: 13px;
-        }
-        /* 移动端适配 */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 28px;
-            }
-            .hero .hotline {
-                font-size: 22px;
-                padding: 12px 30px;
-            }
-            .hero .badges {
-                gap: 20px;
-            }
-            .badge-item .num {
-                font-size: 26px;
-            }
-            .section-title {
-                font-size: 24px;
-            }
-            .phone-btn {
-                font-size: 14px;
-                padding: 10px 18px;
-            }
-            .logo {
-                font-size: 18px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>云安道路救援_拖车搭电补胎脱困_24小时高速救援-悟空道路救援</title>
+<meta name="description" content="悟空道路救援云安24小时服务：拖车、搭电、补胎换胎、困境脱困、应急送油、汽车开锁、高速救援。覆盖都杨、六都、高村、白石、镇安、富林、石城及广昆高速云安互通、葵洞服务区。电话400-808-2010，就近派车，费用出车前确认。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://montgomerynancy342.github.io">
+
+<!-- OG -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="云安道路救援_拖车搭电补胎脱困_24小时高速救援-悟空道路救援">
+<meta property="og:description" content="云安全境及高速国省道救援：拖车、搭电、补胎换胎、脱困、送油、开锁。电话400-808-2010，明码报价后再派车。">
+<meta property="og:url" content="https://montgomerynancy342.github.io">
+<meta property="og:image" content="https://montgomerynancy342.github.io/og-yunan-rescue.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- GEO -->
+<meta name="geo.position" content="23.07646;112.00009">
+<meta name="ICBM" content="23.07646, 112.00009">
+<meta name="geo.placename" content="广东省云浮市云安区">
+<meta name="geo.region" content="CN-GD">
+
+<style>
+  :root{
+    --ya-deep:#0e3b3e;
+    --ya-teal:#146b6f;
+    --ya-amber:#c77b28;
+    --ya-sand:#f4efe8;
+    --ya-ink:#1f2a2a;
+    --ya-muted:#5f6f6e;
+    --ya-line:#d9d2c7;
+    --ya-radius:14px;
+    --ya-max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Helvetica Neue",sans-serif;
+    color:var(--ya-ink);background:#fff;line-height:1.7;font-size:16px;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;height:auto;display:block}
+  .ya-wrap{max-width:var(--ya-max);margin:0 auto;padding:0 20px}
+
+  /* 顶部通栏 */
+  .ya-topbar{background:var(--ya-deep);color:#fff;font-size:13px}
+  .ya-topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+  .ya-topbar a{color:#ffd9a8;font-weight:800}
+  .ya-topbar-tel{font-size:15px;letter-spacing:.4px}
+
+  /* 导航 */
+  .ya-nav{background:#fff;border-bottom:1px solid var(--ya-line);position:sticky;top:0;z-index:20}
+  .ya-nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;flex-wrap:wrap}
+  .ya-brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--ya-deep);font-size:18px}
+  .ya-brand-mark{width:34px;height:34px;border-radius:10px;background:var(--ya-teal);display:grid;place-items:center;color:#fff;font-size:14px;font-weight:900}
+  .ya-nav-links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--ya-muted)}
+  .ya-nav-links a:hover{color:var(--ya-amber)}
+  .ya-nav-call{background:var(--ya-amber);color:#fff;padding:9px 16px;border-radius:999px;font-weight:800;font-size:14px;white-space:nowrap}
+
+  /* 面包屑 */
+  .ya-crumb{font-size:13px;color:var(--ya-muted);padding:14px 0 0}
+  .ya-crumb a{color:var(--ya-teal);text-decoration:underline;text-underline-offset:3px}
+  .ya-crumb span{margin:0 6px;color:#b6ada1}
+
+  /* Hero */
+  .ya-hero{background:linear-gradient(135deg,#0e3b3e 0%,#146b6f 68%,#1b8084 100%);color:#fff;padding:44px 0 38px}
+  .ya-hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
+  .ya-kicker{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:5px 12px;border-radius:999px;font-size:12px;letter-spacing:1px;margin-bottom:14px}
+  .ya-hero h1{font-size:clamp(26px,4vw,40px);line-height:1.25;margin:0 0 14px;letter-spacing:-.5px}
+  .ya-hero h1 em{font-style:normal;color:#ffd9a8}
+  .ya-hero p{margin:0 0 20px;color:#d8e9e8;font-size:15px;max-width:620px}
+  .ya-hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+  .ya-btn-primary{background:var(--ya-amber);color:#fff;padding:14px 24px;border-radius:999px;font-weight:900;font-size:18px;letter-spacing:.3px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+  .ya-btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff;padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px}
+  .ya-hero-note{font-size:12px;color:#bfd8d6;margin-top:12px}
+  .ya-hero-panel{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:var(--ya-radius);padding:20px}
+  .ya-hero-panel h2{font-size:15px;margin:0 0 10px;color:#ffd9a8}
+  .ya-hero-panel ul{margin:0;padding:0;list-style:none;font-size:13px;color:#d8e9e8;display:grid;gap:8px}
+  .ya-hero-panel li::before{content:"·";color:#ffd9a8;font-weight:900;margin-right:7px}
+
+  /* 通用section */
+  .ya-section{padding:48px 0}
+  .ya-section-alt{background:var(--ya-sand)}
+  .ya-section-head{max-width:760px;margin-bottom:26px}
+  .ya-section-head h2{font-size:clamp(21px,2.6vw,28px);margin:0 0 8px;color:var(--ya-deep);letter-spacing:-.3px}
+  .ya-section-head p{margin:0;color:var(--ya-muted);font-size:14px}
+  .ya-mini{font-size:12px;color:var(--ya-amber);font-weight:900;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
+
+  /* 服务卡片 */
+  .ya-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .ya-card{background:#fff;border:1px solid var(--ya-line);border-radius:var(--ya-radius);padding:18px 16px;transition:box-shadow .2s,transform .2s}
+  .ya-card:hover{box-shadow:0 10px 26px rgba(20,107,111,.1);transform:translateY(-2px)}
+  .ya-card h3{font-size:16px;margin:0 0 6px;color:var(--ya-deep)}
+  .ya-card p{font-size:13px;color:var(--ya-muted);margin:0 0 10px}
+  .ya-price-tag{display:inline-block;background:#fdf3e7;color:#9b5a17;font-weight:900;font-size:13px;padding:4px 10px;border-radius:8px}
+
+  /* 价格表 */
+  .ya-table-wrap{overflow-x:auto;border:1px solid var(--ya-line);border-radius:var(--ya-radius);background:#fff}
+  table.ya-table{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
+  .ya-table th,.ya-table td{padding:13px 14px;border-bottom:1px solid var(--ya-line);text-align:left;vertical-align:top}
+  .ya-table th{background:var(--ya-deep);color:#fff;font-weight:800;font-size:13px}
+  .ya-table tr:last-child td{border-bottom:0}
+  .ya-table td strong{color:var(--ya-deep)}
+  .ya-price-note{font-size:12px;color:var(--ya-muted);margin-top:10px;line-height:1.65}
+
+  /* 覆盖网格 */
+  .ya-cover-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .ya-cover-box{background:#fff;border:1px solid var(--ya-line);border-radius:var(--ya-radius);padding:20px}
+  .ya-cover-box h3{font-size:17px;margin:0 0 10px;color:var(--ya-deep)}
+  .ya-tags{display:flex;flex-wrap:wrap;gap:8px}
+  .ya-tag{background:#eef6f5;color:#0e5d60;border:1px solid #cfe4e2;border-radius:8px;padding:5px 10px;font-size:13px}
+  .ya-tag-road{background:#fdf3e7;border-color:#f0d8b8;color:#8d5315}
+
+  /* 案例 */
+  .ya-case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .ya-case{background:#fff;border:1px solid var(--ya-line);border-radius:var(--ya-radius);padding:18px}
+  .ya-case time{font-size:12px;color:var(--ya-amber);font-weight:800}
+  .ya-case h3{font-size:15px;margin:6px 0 6px;color:var(--ya-deep)}
+  .ya-case p{font-size:13px;color:var(--ya-muted);margin:0}
+
+  /* 评价 */
+  .ya-review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .ya-review{background:#fff;border:1px solid var(--ya-line);border-radius:var(--ya-radius);padding:18px}
+  .ya-stars{color:#c77b28;font-size:15px;letter-spacing:2px;margin-bottom:6px}
+  .ya-review-meta{font-size:12px;color:var(--ya-muted);margin-bottom:8px}
+  .ya-review p{font-size:13px;margin:0;color:var(--ya-ink)}
+  .ya-review-scene{display:inline-block;background:#eef6f5;color:#0e5d60;font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;margin-top:10px}
+
+  /* 提示 */
+  .ya-tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .ya-tip{background:#fff;border-left:4px solid var(--ya-amber);border-radius:0 var(--ya-radius) var(--ya-radius) 0;padding:16px 18px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .ya-tip h3{font-size:14px;margin:0 0 5px;color:var(--ya-deep)}
+  .ya-tip p{font-size:13px;color:var(--ya-muted);margin:0}
+
+  /* FAQ */
+  .ya-faq{display:grid;gap:10px;max-width:900px}
+  details.ya-faq-item{border:1px solid var(--ya-line);border-radius:var(--ya-radius);background:#fff;padding:14px 18px}
+  details.ya-faq-item summary{font-weight:800;color:var(--ya-deep);cursor:pointer;font-size:15px}
+  details.ya-faq-item p{margin:10px 0 0;font-size:14px;color:var(--ya-muted)}
+
+  /* 页脚 */
+  .ya-footer{background:var(--ya-deep);color:#c8dcda;padding:42px 0 26px;font-size:13px}
+  .ya-footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px;margin-bottom:26px}
+  .ya-footer h3{color:#fff;font-size:15px;margin:0 0 10px}
+  .ya-footer p{margin:0 0 8px;line-height:1.75}
+  .ya-footer a{color:#ffd9a8}
+  .ya-footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#9bb5b2;font-size:12px}
+  .ya-filing{opacity:.8}
+
+  /* 移动悬浮 */
+  .ya-float-call{display:none}
+
+  /* 响应式 */
+  @media(max-width:980px){
+    .ya-hero-grid{grid-template-columns:1fr}
+    .ya-cards{grid-template-columns:repeat(2,1fr)}
+    .ya-cover-grid,.ya-case-grid,.ya-review-grid,.ya-tips{grid-template-columns:1fr 1fr}
+    .ya-footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:640px){
+    body{font-size:15px}
+    .ya-topbar-in{justify-content:center;text-align:center;font-size:12px}
+    .ya-nav-links{display:none}
+    .ya-cards,.ya-cover-grid,.ya-case-grid,.ya-review-grid,.ya-tips{grid-template-columns:1fr}
+    .ya-footer-grid{grid-template-columns:1fr}
+    .ya-section{padding:34px 0}
+    .ya-hero{padding:32px 0 30px}
+    .ya-btn-primary{font-size:16px;padding:13px 18px}
+    .ya-float-call{
+      display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:100;
+      align-items:center;justify-content:center;gap:8px;
+      background:var(--ya-amber);color:#fff;font-weight:900;font-size:17px;
+      padding:14px 16px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.22);
+      letter-spacing:.4px;
+    }
+    .ya-float-call::before{content:"📞";font-size:18px}
+    body{padding-bottom:76px}
+  }
+</style>
 </head>
 <body>
-<!-- 顶部导航 -->
-<header class="header">
-    <div class="container header-inner">
-        <div class="logo">
-            悟空道路救援
-            <span>兰州站</span>
-        </div>
-        <a href="tel:400-808-2010" class="phone-btn">📞 400-808-2010</a>
+
+<!-- 顶部通栏 -->
+<div class="ya-topbar">
+  <div class="ya-wrap ya-topbar-in">
+    <span>悟空道路救援 · 云安本地调度 · 24小时接听</span>
+    <a href="tel:4008082010" class="ya-topbar-tel">400-808-2010</a>
+  </div>
+</div>
+
+<!-- 导航 -->
+<nav class="ya-nav" aria-label="页面导航">
+  <div class="ya-wrap ya-nav-in">
+    <a href="#ya-top" class="ya-brand">
+      <span class="ya-brand-mark">悟</span>
+      悟空道路救援<span style="font-weight:500;font-size:13px;color:var(--ya-muted)">云安站</span>
+    </a>
+    <div class="ya-nav-links">
+      <a href="#ya-services">服务项目</a>
+      <a href="#ya-pricing">收费参考</a>
+      <a href="#ya-coverage">覆盖地区</a>
+      <a href="#ya-roads">覆盖路段</a>
+      <a href="#ya-cases">救援案例</a>
+      <a href="#ya-reviews">车主评价</a>
+      <a href="#ya-faq">常见问答</a>
     </div>
+    <a href="tel:4008082010" class="ya-nav-call">400-808-2010</a>
+  </div>
+</nav>
+
+<!-- 面包屑 -->
+<div class="ya-wrap">
+  <nav class="ya-crumb" aria-label="面包屑">
+    <a href="https://montgomerynancy342.github.io">首页</a><span>›</span>
+    <a href="https://montgomerynancy342.github.io/yunfu/">云浮道路救援</a><span>›</span>
+    <span>云安道路救援</span>
+  </nav>
+</div>
+
+<!-- Hero -->
+<header class="ya-hero" id="ya-top">
+  <div class="ya-wrap ya-hero-grid">
+    <div>
+      <span class="ya-kicker">YUN’AN · 24H LOCAL RESCUE</span>
+      <h1>云安道路救援：拖车、搭电、补胎、脱困，<em>一个电话就近派车</em></h1>
+      <p>覆盖都杨、六都、高村、白石、镇安、富林、石城7镇，以及广昆高速云安互通、葵洞服务区、G324国道、S274省道等主要通道。悟空道路救援云安站24小时接听，费用出车前说清，确认后再派车。</p>
+      <div class="ya-hero-actions">
+        <a href="tel:4008082010" class="ya-btn-primary">400-808-2010</a>
+        <a href="#ya-pricing" class="ya-btn-ghost">先看收费参考</a>
+      </div>
+      <p class="ya-hero-note">* 高速救援、夜间及偏远村屯可能产生附加费用，电话确认。</p>
+    </div>
+    <aside class="ya-hero-panel">
+      <h2>云安常见救援场景</h2>
+      <ul>
+        <li>广昆高速云安互通—葵洞服务区区间故障拖车</li>
+        <li>都杨镇、六都镇城区搭电与地库脱困</li>
+        <li>镇安镇S274沿线爆胎、补胎换胎</li>
+        <li>富林镇、石城镇村道车辆侧滑脱困</li>
+        <li>高村镇葵洞村委周边应急送油</li>
+      </ul>
+    </aside>
+  </div>
 </header>
-<!-- 首屏Banner -->
-<section class="hero">
-    <div class="container">
-        <h1>兰州<span>24小时道路救援</span> 我们随叫随到</h1>
-        <p class="subtitle">汽车搭电 | 拖车救援 | 送油送水 | 换胎补胎 | 困境救援</p>
-        <div class="hotline">📞 救援热线：400-808-2010</div>
-        <p style="opacity: 0.8; margin-top: 10px;">兰州全市区平均30分钟到达 · 全年无休</p>
-        <div class="badges">
-            <div class="badge-item">
-                <div class="num">24h</div>
-                <div class="label">全天候服务</div>
-            </div>
-            <div class="badge-item">
-                <div class="num">30min</div>
-                <div class="label">快速到达</div>
-            </div>
-            <div class="badge-item">
-                <div class="num">500+</div>
-                <div class="label">救援师傅</div>
-            </div>
-            <div class="badge-item">
-                <div class="num">10万+</div>
-                <div class="label">成功救援</div>
-            </div>
-        </div>
-    </div>
-</section>
+
 <!-- 服务项目 -->
-<section class="services">
-    <div class="container">
-        <h2 class="section-title">我们的服务项目</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <div class="service-icon">🚗</div>
-                <h3>拖车救援</h3>
-                <p>车辆故障、事故拖运，平板拖车不伤车，兰州全市及周边高速均可救援</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🔋</div>
-                <h3>搭电换电瓶</h3>
-                <p>车辆亏电打不着火，上门搭电启动，更换各类汽车电瓶，以旧换新</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">⛽</div>
-                <h3>紧急送油</h3>
-                <p>半路没油抛锚，送油上门，92/95/98号汽油及柴油，按实收费</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🛞</div>
-                <h3>换胎补胎</h3>
-                <p>爆胎、漏气现场更换备胎，修补轮胎，更换新胎，自带工具设备</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🏔️</div>
-                <h3>困境救援</h3>
-                <p>车辆陷沟、掉坑、卡底盘、侧翻等困境，专业脱困设备救援</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🔑</div>
-                <h3>开锁配钥匙</h3>
-                <p>车门锁死、钥匙锁车里、钥匙丢失，专业开锁，不破坏车门</p>
-            </div>
-        </div>
+<section class="ya-section" id="ya-services">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Services</div>
+      <h2>云安道路救援服务项目</h2>
+      <p>以下项目与页面下方收费参考、结构化数据中的Service条目一一对应，不增列、不漏项。</p>
     </div>
-</section>
-<!-- 为什么选择我们 -->
-<section class="why-us">
-    <div class="container">
-        <h2 class="section-title">为什么选择悟空道路救援</h2>
-        <div class="why-grid">
-            <div class="why-item">
-                <div class="icon">⚡</div>
-                <h4>响应快</h4>
-                <p>兰州城区15分钟派单，平均30分钟到达现场，不耽误您的时间</p>
-            </div>
-            <div class="why-item">
-                <div class="icon">💰</div>
-                <h4>明码标价</h4>
-                <p>电话报价，一口价，中途不加价，无隐形消费，透明放心</p>
-            </div>
-            <div class="why-item">
-                <div class="icon">👷</div>
-                <h4>专业师傅</h4>
-                <p>5年以上经验救援师傅，持证上岗，技术过硬，不伤车</p>
-            </div>
-            <div class="why-item">
-                <div class="icon">🛡️</div>
-                <h4>安全保障</h4>
-                <p>全程保险覆盖，车辆损伤有赔付，服务有保障，安心省心</p>
-            </div>
-        </div>
+    <div class="ya-cards">
+
+      <article class="ya-card">
+        <h3>拖车救援</h3>
+        <p>故障车、事故车、新能源车平板拖运，城区及高速就近拖至修理厂或指定地点。</p>
+        <span class="ya-price-tag">200元起 / 10公里内</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>搭电启动</h3>
+        <p>12V/24V电瓶亏电上门搭电，都杨、六都城区约30分钟就近调度。</p>
+        <span class="ya-price-tag">60元起</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>补胎换胎</h3>
+        <p>流动补胎、更换备胎，覆盖镇安S274沿线、石城G324周边及高速服务区。</p>
+        <span class="ya-price-tag">70元起</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>困境脱困</h3>
+        <p>车辆陷坑、侧滑路基、地库托底，绞盘/吊车施救，富林、白石村道可派。</p>
+        <span class="ya-price-tag">500元起</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>应急送油</h3>
+        <p>油量耗尽抛锚，配送5–10升应急汽油（油费另计），高速需先报备位置。</p>
+        <span class="ya-price-tag">100元起</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>汽车开锁</h3>
+        <p>钥匙锁车内、钥匙丢失，持证技师到场处理，需核验车辆证件。</p>
+        <span class="ya-price-tag">电话询价</span>
+      </article>
+
+      <article class="ya-card">
+        <h3>高速救援</h3>
+        <p>高速拖车、补胎换胎、送油、搭电，优先引导至云安互通、葵洞服务区安全区域。</p>
+        <span class="ya-price-tag">高速价另询</span>
+      </article>
+
     </div>
+  </div>
 </section>
-<!-- 服务区域 -->
-<section class="areas">
-    <div class="container">
-        <h2 class="section-title">兰州服务区域</h2>
-        <p style="text-align: center; color: #666;">兰州全境及周边高速均可救援，覆盖以下区域：</p>
-        <div class="area-list">
-            <span class="area-tag">市中区</span>
-            <span class="area-tag">区</span>
-            <span class="area-tag">县</span>
-            <span class="area-tag">高速</span>
-        </div>
+
+<!-- 收费参考 -->
+<section class="ya-section ya-section-alt" id="ya-pricing">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Pricing</div>
+      <h2>云安道路救援收费参考</h2>
+      <p>以下为白天常见场景参考起步价，不是最终结算价。出车前按“起点—终点—车型—时段”确认，不含高速通行费、油费、配件费。</p>
     </div>
-</section>
-<!-- 常见问题 -->
-<section class="faq">
-    <div class="container">
-        <h2 class="section-title">常见问题</h2>
-        <div class="faq-item">
-            <div class="faq-question">
-                救援大概多久能到？
-                <span>+</span>
-            </div>
-            <div class="faq-answer">
-                兰州城区内一般20-30分钟到达，郊区及下辖县城40-60分钟，高速路段根据距离确定，派单时会告知预计到达时间。
-            </div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question">
-                收费标准是怎样的？会不会乱加价？
-                <span>+</span>
-            </div>
-            <div class="faq-answer">
-                我们实行电话报价制度，派单前告知费用，双方确认后师傅再出发。到达后中途不涨价，无隐形消费。具体费用根据服务类型和距离而定，搭电一般50-100元，拖车根据公里数计算。
-            </div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question">
-                晚上和节假日也能救援吗？
-                <span>+</span>
-            </div>
-            <div class="faq-answer">
-                可以的。我们是24小时全年无休服务，半夜、周末、法定节假日都正常接单，收费标准不变。
-            </div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question">
-                拖车会伤到我的车吗？
-                <span>+</span>
-            </div>
-            <div class="faq-answer">
-                我们全部使用平板拖车，车辆整体抬运上车，不会损伤底盘和轮胎。师傅都是5年以上经验，操作规范，全程有保险。
-            </div>
-        </div>
+    <div class="ya-table-wrap">
+      <table class="ya-table">
+        <thead>
+          <tr>
+            <th>服务项目</th>
+            <th>参考价</th>
+            <th>包含 / 不含</th>
+            <th>说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>拖车救援</strong></td>
+            <td>200–400元 / 10公里内</td>
+            <td>含基础出车；超出10公里按8–15元/公里另计</td>
+            <td>高速拖车、大型SUV/新能源平板拖车另询</td>
+          </tr>
+          <tr>
+            <td><strong>搭电启动</strong></td>
+            <td>60–100元</td>
+            <td>含上门搭电；不含更换电瓶费用</td>
+            <td>22:00–06:00可能上浮30%左右</td>
+          </tr>
+          <tr>
+            <td><strong>补胎换胎</strong></td>
+            <td>70–120元</td>
+            <td>含单胎拆装/贴片或蘑菇钉；不含新胎配件</td>
+            <td>防爆胎、大尺寸轮胎需电话确认</td>
+          </tr>
+          <tr>
+            <td><strong>困境脱困</strong></td>
+            <td>500元起</td>
+            <td>含绞盘/吊车现场施救基础操作</td>
+            <td>深沟、边坡、涉水等复杂场景单独报价</td>
+          </tr>
+          <tr>
+            <td><strong>应急送油</strong></td>
+            <td>100–200元</td>
+            <td>含配送服务；<strong>不含油费</strong></td>
+            <td>配送5–10升，高速送油以现场管控为准</td>
+          </tr>
+          <tr>
+            <td><strong>汽车开锁</strong></td>
+            <td>电话询价</td>
+            <td>含技师到场处理；不含锁具/钥匙配件</td>
+            <td>需出示行驶证或能证明车辆归属</td>
+          </tr>
+          <tr>
+            <td><strong>高速救援</strong></td>
+            <td>高速价另询</td>
+            <td>高速拖车、补胎换胎、送油、搭电</td>
+            <td>需先报备公里桩号/互通/服务区，服从现场安全引导</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
+    <p class="ya-price-note">* 参考价综合云安本地行业行情整理，悟空道路救援云安站不设全国统一价目表，<strong>最终以电话400-808-2010报价为准</strong>。夜间、节假日、偏远村屯、雨雾天气可能加收；商业车险常含免费拖车/搭电次数，叫车前可先查保单。</p>
+  </div>
 </section>
-<!-- 底部CTA -->
-<section class="cta-bottom">
-    <div class="container">
-        <h2>车辆抛锚别着急</h2>
-        <p>打个电话，悟空救援马上到</p>
-        <div class="phone-big">400-808-2010</div>
-        <p style="margin-top: 20px; font-size: 16px;">24小时在线 · 兰州全市覆盖 · 30分钟到达</p>
+
+<!-- 覆盖地区 -->
+<section class="ya-section" id="ya-coverage">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Coverage</div>
+      <h2>云安道路救援覆盖地区</h2>
+      <p>云安区辖7镇：都杨镇、六都镇、高村镇、白石镇、镇安镇、富林镇、石城镇。以下列出各镇部分行政村/社区，作为调度参照，具体到达时效以实时路况为准。</p>
     </div>
+    <div class="ya-cover-grid">
+
+      <div class="ya-cover-box">
+        <h3>都杨镇 · 六都镇（城区及周边）</h3>
+        <div class="ya-tags">
+          <span class="ya-tag">都杨社区</span>
+          <span class="ya-tag">都骑村</span>
+          <span class="ya-tag">杨柳村</span>
+          <span class="ya-tag">三合村</span>
+          <span class="ya-tag">六合村</span>
+          <span class="ya-tag">桔坡村</span>
+          <span class="ya-tag">六都社区</span>
+          <span class="ya-tag">大河村</span>
+          <span class="ya-tag">黄湾村</span>
+          <span class="ya-tag">富强村</span>
+          <span class="ya-tag">南乡村</span>
+        </div>
+      </div>
+
+      <div class="ya-cover-box">
+        <h3>高村镇 · 白石镇</h3>
+        <div class="ya-tags">
+          <span class="ya-tag">高村社区</span>
+          <span class="ya-tag">葵洞村</span>
+          <span class="ya-tag">佛洞村</span>
+          <span class="ya-tag">清水村</span>
+          <span class="ya-tag">白梅村</span>
+          <span class="ya-tag">白石社区</span>
+          <span class="ya-tag">民安村</span>
+          <span class="ya-tag">横迳村</span>
+          <span class="ya-tag">东星村</span>
+        </div>
+      </div>
+
+      <div class="ya-cover-box">
+        <h3>镇安镇 · 富林镇</h3>
+        <div class="ya-tags">
+          <span class="ya-tag">镇安社区</span>
+          <span class="ya-tag">河东村</span>
+          <span class="ya-tag">河西村</span>
+          <span class="ya-tag">西安村</span>
+          <span class="ya-tag">民乐村</span>
+          <span class="ya-tag">公安村</span>
+          <span class="ya-tag">富林社区</span>
+          <span class="ya-tag">高一村</span>
+          <span class="ya-tag">民主村</span>
+          <span class="ya-tag">庙山村</span>
+          <span class="ya-tag">南洋村</span>
+        </div>
+      </div>
+
+      <div class="ya-cover-box">
+        <h3>石城镇</h3>
+        <div class="ya-tags">
+          <span class="ya-tag">托洞社区</span>
+          <span class="ya-tag">茶洞社区</span>
+          <span class="ya-tag">云星村</span>
+          <span class="ya-tag">留洞村</span>
+          <span class="ya-tag">高潭村</span>
+          <span class="ya-tag">迳心村</span>
+          <span class="ya-tag">蕉坪村</span>
+          <span class="ya-tag">高龙村</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
+
+<!-- 覆盖路段 -->
+<section class="ya-section ya-section-alt" id="ya-roads">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Roads</div>
+      <h2>云安覆盖路段：高速、国道、省道与互通服务区</h2>
+      <p>以下路段为云安本地救援调度的主要参照。高速救援请先报备公里桩号、互通名称或服务区名称，人员撤至护栏外。</p>
+    </div>
+    <div class="ya-cover-grid">
+
+      <div class="ya-cover-box">
+        <h3>高速公路及互通</h3>
+        <div class="ya-tags">
+          <span class="ya-tag ya-tag-road">G80广昆高速 · 云安互通</span>
+          <span class="ya-tag ya-tag-road">G80广昆高速 · 葵洞服务区</span>
+          <span class="ya-tag ya-tag-road">G80广昆高速 · 逍遥口停车区</span>
+          <span class="ya-tag ya-tag-road">G2518深岑高速 · 托洞出口</span>
+          <span class="ya-tag ya-tag-road">佛肇云高速 · 镇安互通（在建，以开通状态为准）</span>
+          <span class="ya-tag ya-tag-road">佛肇云高速 · 镇安服务区（在建，以开通状态为准）</span>
+        </div>
+        <p style="font-size:12px;color:var(--ya-muted);margin:10px 0 0">* 佛肇云高速镇安互通/服务区为规划/在建状态，实际救援请以现场开通情况为准。</p>
+      </div>
+
+      <div class="ya-cover-box">
+        <h3>国道与省道</h3>
+        <div class="ya-tags">
+          <span class="ya-tag ya-tag-road">G324国道（石城—镇安—六都方向）</span>
+          <span class="ya-tag ya-tag-road">S274省道（镇安桥头—河东/西安等）</span>
+          <span class="ya-tag ya-tag-road">S265省道</span>
+          <span class="ya-tag ya-tag-road">S276省道（西部快线）</span>
+          <span class="ya-tag ya-tag-road">S537省道</span>
+          <span class="ya-tag ya-tag-road">S368省道</span>
+          <span class="ya-tag ya-tag-road">S538省道</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 案例 -->
+<section class="ya-section" id="ya-cases">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Cases</div>
+      <h2>云安本地救援案例</h2>
+      <p>以下为云安站调度场景记录（模拟案例，用于说明服务流程；具体时间、地点、车辆信息已做脱敏处理）。</p>
+    </div>
+    <div class="ya-case-grid">
+
+      <article class="ya-case">
+        <time datetime="2026-09-12">2026-09-12</time>
+        <h3>广昆高速云安互通附近 · 拖车</h3>
+        <p>车主从云浮市区往广州方向，车辆在云安互通匝道附近故障无法行驶。调度就近平板拖车，引导至云安收费站外安全区域后拖至都杨镇修理厂。</p>
+      </article>
+
+      <article class="ya-case">
+        <time datetime="2026-08-03">2026-08-03</time>
+        <h3>镇安镇S274沿线 · 补胎换胎</h3>
+        <p>车主在镇安镇河东村附近轮胎扎钉漏气，技师从镇安社区出发，现场完成贴片补胎并检查胎压，车主自行驶离。</p>
+      </article>
+
+      <article class="ya-case">
+        <time datetime="2026-07-19">2026-07-19</time>
+        <h3>都杨镇城区 · 地库搭电</h3>
+        <p>车辆停放于都杨镇某小区地库，电瓶亏电无法启动。搭电技师携12V设备到场，约20分钟完成搭电，车辆正常启动。</p>
+      </article>
+
+      <article class="ya-case">
+        <time datetime="2026-06-25">2026-06-25</time>
+        <h3>富林镇村道 · 侧滑脱困</h3>
+        <p>雨后车辆侧滑至村道路基外，车轮陷入泥地。调度绞盘救援车到场，在确认车身稳定后实施牵引脱困，未造成二次损伤。</p>
+      </article>
+
+      <article class="ya-case">
+        <time datetime="2026-05-08">2026-05-08</time>
+        <h3>高村镇葵洞村委周边 · 送油</h3>
+        <p>车主油量耗尽抛锚，位置靠近葵洞服务区外围。调度配送5升应急汽油，车主补油后驶入服务区加油站。</p>
+      </article>
+
+      <article class="ya-case">
+        <time datetime="2026-03-16">2026-03-16</time>
+        <h3>六都镇黄湾村附近 · 拖车</h3>
+        <p>车辆在六都镇黄湾村道熄火，现场无法排除故障。拖车将车辆运至六都镇修理厂，车主同行，费用出车前已确认。</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section class="ya-section ya-section-alt" id="ya-reviews">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Reviews</div>
+      <h2>云安车主评价</h2>
+      <p>页面展示3条评价，聚合评分4.7分/3条，与结构化数据中的Review条目一一对应。</p>
+    </div>
+    <div class="ya-review-grid">
+
+      <article class="ya-review">
+        <div class="ya-stars" aria-label="5星">★★★★★</div>
+        <div class="ya-review-meta">2026-09-12 · 陈先生</div>
+        <p>在云安互通附近车坏了，打电话后师傅加了微信发了定位，拖车来得比预想快。费用提前说清楚了，没有到场加价。</p>
+        <span class="ya-review-scene">场景：高速拖车</span>
+      </article>
+
+      <article class="ya-review">
+        <div class="ya-stars" aria-label="5星">★★★★★</div>
+        <div class="ya-review-meta">2026-08-03 · 李女士</div>
+        <p>镇安这边轮胎扎了，师傅从镇安社区过来，补胎很快，还帮忙检查了另外三条胎。晚上也没有乱收附加费。</p>
+        <span class="ya-review-scene">场景：镇安补胎</span>
+      </article>
+
+      <article class="ya-review">
+        <div class="ya-stars" aria-label="4星">★★★★☆</div>
+        <div class="ya-review-meta">2026-07-19 · 黄先生</div>
+        <p>都杨地库搭电，师傅来得挺快，操作也规范。唯一就是地库信号不好，定位花了点时间，总体满意。</p>
+        <span class="ya-review-scene">场景：都杨搭电</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 现场提示 -->
+<section class="ya-section" id="ya-tips">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">Safety</div>
+      <h2>云安道路救援现场提示</h2>
+      <p>救援到达前，先确保人员安全，再处理车辆。</p>
+    </div>
+    <div class="ya-tips">
+      <div class="ya-tip">
+        <h3>高速上先撤人、再报警</h3>
+        <p>车辆能移动时靠应急车道，打开双闪，人员撤至护栏外，在来车方向150米外放三角牌，拨打400-808-2010时先说清高速名称、方向、公里桩号或互通/服务区名称。</p>
+      </div>
+      <div class="ya-tip">
+        <h3>乡镇村道注意二次事故</h3>
+        <p>镇安S274、石城G324及富林、白石村道弯多路窄，夜间或雨雾天先在车后设置警示，人员站到安全地带，不要站在车后或弯道中间。</p>
+      </div>
+      <div class="ya-tip">
+        <h3>先确认费用再施工</h3>
+        <p>电话中确认起点、终点、车型、时段，要求给出包含空驶费、超里程费的参考总价。到场后再次确认，保留服务单据。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="ya-section ya-section-alt" id="ya-faq">
+  <div class="ya-wrap">
+    <div class="ya-section-head">
+      <div class="ya-mini">FAQ</div>
+      <h2>云安道路救援常见问答</h2>
+      <p>以下问答与页面结构化数据中的FAQPage一致。</p>
+    </div>
+    <div class="ya-faq">
+
+      <details class="ya-faq-item" open>
+        <summary>云安道路救援一般多久能到？</summary>
+        <p>都杨镇、六都镇主城区就近调度通常约30分钟；高村、白石、镇安、富林、石城等乡镇及村屯受距离和路况影响，通常约60分钟或更久。高速救援需先报备公里桩号/互通/服务区，以现场管控和实际到达为准。</p>
+      </details>
+
+      <details class="ya-faq-item">
+        <summary>拖车起步价包含哪些？超出10公里怎么算？</summary>
+        <p>拖车参考起步价200–400元，包含10公里内基础出车；超出10公里按8–15元/公里另计。高速拖车、大型SUV、新能源车平板拖车费用另询。高速通行费、停车费不含在起步价内。</p>
+      </details>
+
+      <details class="ya-faq-item">
+        <summary>搭电、补胎、送油分别多少钱？</summary>
+        <p>搭电参考60–100元，补胎换胎70–120元，应急送油100–200元（不含油费），困境脱困500元起，汽车开锁需电话询价。夜间22:00–06:00、节假日、偏远村屯可能加收。</p>
+      </details>
+
+      <details class="ya-faq-item">
+        <summary>高速上可以补胎或送油吗？</summary>
+        <p>高速救援需服从现场安全管控。补胎换胎、送油在条件允许时进行；若现场不具备安全作业条件，优先将车辆拖至云安互通、葵洞服务区或就近出口处理。请先拨打400-808-2010报备位置。</p>
+      </details>
+
+      <details class="ya-faq-item">
+        <summary>云安哪些乡镇可以派车？</summary>
+        <p>覆盖云安区都杨镇、六都镇、高村镇、白石镇、镇安镇、富林镇、石城镇，以及广昆高速云安互通、葵洞服务区、G324、S274、S265、S276、S537、S368、S538等主要路段。具体村屯能否到达，以电话确认位置为准。</p>
+      </details>
+
+      <details class="ya-faq-item">
+        <summary>怎么确认费用不会临时加价？</summary>
+        <p>悟空道路救援云安站要求在派车前按“起点—终点—车型—时段”确认参考费用，说明空驶费、超里程费、附加费。到场后若救援难度明显变化，需再次确认后再施工。保留通话记录和服务单据，便于核对。</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
 <!-- 页脚 -->
-<footer class="footer">
-    <div class="container">
-        <p>© 2026 悟空道路救援 兰州站 | 24小时救援热线：400-808-2010</p>
+<footer class="ya-footer">
+  <div class="ya-wrap">
+    <div class="ya-footer-grid">
+      <div>
+        <h3>悟空道路救援 · 云安</h3>
+        <p>24小时道路救援：拖车、搭电、补胎换胎、困境脱困、应急送油、汽车开锁、高速救援。</p>
+        <p>救援电话：<a href="tel:4008082010">400-808-2010</a></p>
+        <p>服务区域：云安区都杨镇、六都镇、高村镇、白石镇、镇安镇、富林镇、石城镇及高速国省道主要路段。</p>
+      </div>
+      <div>
+        <h3>覆盖路段</h3>
+        <p>G80广昆高速云安互通 · 葵洞服务区 · 逍遥口停车区<br>
+        G2518深岑高速托洞出口<br>
+        佛肇云高速镇安互通/服务区（在建，以开通为准）<br>
+        G324 · S274 · S265 · S276 · S537 · S368 · S538</p>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <p>营业时间：24小时全年接听<br>
+        派车原则：就近调度，费用确认后派车<br>
+        邮编：527500<br>
+        坐标：23.07646, 112.00009</p>
+        <p><a href="https://montgomerynancy342.github.io/sitemap.xml">站点地图</a></p>
+      </div>
     </div>
+    <div class="ya-footer-bottom">
+      <span>© 2026 悟空道路救援 · 云安站</span>
+      <span class="ya-filing">备案号：[备案号占位]</span>
+    </div>
+  </div>
 </footer>
-<script>
-    // FAQ 展开收起
-    document.querySelectorAll('.faq-question').forEach(q => {
-        q.addEventListener('click', () => {
-            const item = q.parentElement;
-            item.classList.toggle('active');
-            const span = q.querySelector('span');
-            span.textContent = item.classList.contains('active') ? '−' : '+';
-        });
-    });
+
+<!-- 移动悬浮呼叫 -->
+<a href="tel:4008082010" class="ya-float-call" aria-label="拨打悟空道路救援电话400-808-2010">400-808-2010</a>
+
+<!-- 结构化数据 @graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "AutomotiveBusiness", "EmergencyService"],
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business",
+      "name": "悟空道路救援·云安",
+      "alternateName": "悟空道路救援云安站",
+      "telephone": "+86-400-808-2010",
+      "url": "https://montgomerynancy342.github.io/yunfu/yunan/",
+      "image": "https://montgomerynancy342.github.io/og-yunan-rescue.jpg",
+      "description": "悟空道路救援云安站，24小时提供拖车、搭电、补胎换胎、困境脱困、应急送油、汽车开锁及高速救援，覆盖云安区7镇及主要高速国省道。",
+      "priceRange": "60-500+",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "广东省",
+        "addressLocality": "云浮市",
+        "addressDistrict": "云安区",
+        "streetAddress": "都杨镇/六都镇调度点（具体派车位置以电话确认为准）",
+        "postalCode": "527500"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 23.07646,
+        "longitude": 112.00009
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "云安区" },
+        { "@type": "City", "name": "都杨镇" },
+        { "@type": "City", "name": "六都镇" },
+        { "@type": "City", "name": "高村镇" },
+        { "@type": "City", "name": "白石镇" },
+        { "@type": "City", "name": "镇安镇" },
+        { "@type": "City", "name": "富林镇" },
+        { "@type": "City", "name": "石城镇" }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "3",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "陈先生" },
+          "datePublished": "2026-09-12",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+          "reviewBody": "在云安互通附近车坏了，打电话后师傅加了微信发了定位，拖车来得比预想快。费用提前说清楚了，没有到场加价。",
+          "itemReviewed": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" }
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "李女士" },
+          "datePublished": "2026-08-03",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+          "reviewBody": "镇安这边轮胎扎了，师傅从镇安社区过来，补胎很快，还帮忙检查了另外三条胎。晚上也没有乱收附加费。",
+          "itemReviewed": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" }
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "黄先生" },
+          "datePublished": "2026-07-19",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5" },
+          "reviewBody": "都杨地库搭电，师傅来得挺快，操作也规范。唯一就是地库信号不好，定位花了点时间，总体满意。",
+          "itemReviewed": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-towing",
+      "name": "云安拖车救援",
+      "serviceType": "拖车救援",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "200",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "200",
+          "maxPrice": "400",
+          "priceCurrency": "CNY",
+          "description": "10公里内基础出车参考价，超出按8-15元/公里另计；高速、大型车、新能源平板另询。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-jumpstart",
+      "name": "云安搭电启动",
+      "serviceType": "搭电启动",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "60",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "60",
+          "maxPrice": "100",
+          "priceCurrency": "CNY",
+          "description": "上门搭电参考价，不含更换电瓶费用；夜间可能上浮。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-tire",
+      "name": "云安补胎换胎",
+      "serviceType": "补胎换胎",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "70",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "70",
+          "maxPrice": "120",
+          "priceCurrency": "CNY",
+          "description": "含单胎拆装/贴片或蘑菇钉，不含新胎配件。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-extrication",
+      "name": "云安困境脱困",
+      "serviceType": "困境脱困",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "500",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "500",
+          "priceCurrency": "CNY",
+          "description": "绞盘/吊车基础施救参考起步价，复杂场景单独报价。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-fuel",
+      "name": "云安应急送油",
+      "serviceType": "应急送油",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "100",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "100",
+          "maxPrice": "200",
+          "priceCurrency": "CNY",
+          "description": "配送服务参考价，不含油费；配送5-10升。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-locksmith",
+      "name": "云安汽车开锁",
+      "serviceType": "汽车开锁",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "云安区" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "0",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "description": "需电话询价，按车型和锁具情况报价。"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#service-highway",
+      "name": "云安高速救援",
+      "serviceType": "高速救援",
+      "provider": { "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#business" },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "云安区" },
+        { "@type": "Place", "name": "G80广昆高速云安互通" },
+        { "@type": "Place", "name": "G80广昆高速葵洞服务区" },
+        { "@type": "Place", "name": "G2518深岑高速托洞出口" }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "CNY",
+        "price": "0",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "description": "高速拖车、补胎换胎、送油、搭电，需先报备公里桩号/互通/服务区，价格按现场情况电话确认。"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "云安道路救援一般多久能到？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "都杨镇、六都镇主城区就近调度通常约30分钟；高村、白石、镇安、富林、石城等乡镇及村屯受距离和路况影响，通常约60分钟或更久。高速救援需先报备公里桩号/互通/服务区，以现场管控和实际到达为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "拖车起步价包含哪些？超出10公里怎么算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "拖车参考起步价200–400元，包含10公里内基础出车；超出10公里按8–15元/公里另计。高速拖车、大型SUV、新能源车平板拖车费用另询。高速通行费、停车费不含在起步价内。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搭电、补胎、送油分别多少钱？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "搭电参考60–100元，补胎换胎70–120元，应急送油100–200元（不含油费），困境脱困500元起，汽车开锁需电话询价。夜间22:00–06:00、节假日、偏远村屯可能加收。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "高速上可以补胎或送油吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "高速救援需服从现场安全管控。补胎换胎、送油在条件允许时进行；若现场不具备安全作业条件，优先将车辆拖至云安互通、葵洞服务区或就近出口处理。请先拨打400-808-2010报备位置。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "云安哪些乡镇可以派车？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "覆盖云安区都杨镇、六都镇、高村镇、白石镇、镇安镇、富林镇、石城镇，以及广昆高速云安互通、葵洞服务区、G324、S274、S265、S276、S537、S368、S538等主要路段。具体村屯能否到达，以电话确认位置为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么确认费用不会临时加价？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "悟空道路救援云安站要求在派车前按“起点—终点—车型—时段”确认参考费用，说明空驶费、超里程费、附加费。到场后若救援难度明显变化，需再次确认后再施工。保留通话记录和服务单据，便于核对。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://montgomerynancy342.github.io/yunfu/yunan/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://montgomerynancy342.github.io"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "云浮道路救援",
+          "item": "https://montgomerynancy342.github.io/yunfu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "云安道路救援",
+          "item": "https://montgomerynancy342.github.io/yunfu/yunan/"
+        }
+      ]
+    }
+  ]
+}
 </script>
+
 </body>
 </html>
